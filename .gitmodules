@@ -1,0 +1,3 @@
+[submodule ".envrsyncdeploy"]
+	path = .envrsyncdeploy
+	url = git@github.com:mhofma1r/webdev3.git
